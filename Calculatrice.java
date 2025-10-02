@@ -4,7 +4,7 @@ public class Calculatrice {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        System.out.println("=== Calculatrice simple ===");
+        System.out.println("=== Allo Calculatrice simple ===");
         System.out.print("Entrez le premier nombre : ");
         double a = sc.nextDouble();
 
